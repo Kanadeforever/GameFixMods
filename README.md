@@ -32,6 +32,24 @@ Some game fix/hack mods.
   - 为中英文恢复日文独占的技能CD/SP机制切换
   - 为中日文调整手柄为A确定B取消。
 
+## [BALDR SKY](https://store.steampowered.com/app/741140/Baldr_Sky/)
+- [BALDR SKY Steam Version Crash fix](https://github.com/Kanadeforever/GameFixMods/releases/download/baldrsky/baldrsky_crash_fix.zip)
+  - 为中文版制作的，当然英文版也能用
+  - 也支持侧载dxvk和reshade，方便自己挂合适的滤镜以及转vulkan
+
+## [Dino Crisis 2](https://store.steampowered.com/app/4249140/Dino_Crisis_2/)
+- [Dino Crisis 2 Modern Controls](https://github.com/Kanadeforever/GameFixMods/releases/download/dinocrisis/DinoCrisis2ModernControls.zip)
+  - 为日文版制作的，英文版不能用
+  - 需要ultimate asi loader
+  - 支持我在别的地方发的官方中文恢复补丁
+
+## [WRC 4 FIA World Rally Championship](https://store.steampowered.com/app/256330/WRC_4_FIA_World_Rally_Championship/)
+- [WRC4QOL](https://github.com/Kanadeforever/GameFixMods/releases/download/wrc/WRC4QOL.zip)
+  - 解除分辨率选择限制，4K随便设置；
+  - 修复了进游戏的无效等待时间
+  - 跳过片头动画
+  - 强烈建议配合dxvk一起使用。
+
 # Other Game Patch
 
 ## General
