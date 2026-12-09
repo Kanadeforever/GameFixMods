@@ -32,6 +32,16 @@ Some game fix/hack mods.
   - 为中英文恢复日文独占的技能CD/SP机制切换
   - 为中日文调整手柄为A确定B取消。
 
+## [討鬼伝 極/Toukiden Kiwami](https://store.steampowered.com/app/363440/Toukiden_Kiwami/)
+- [A Button Confirm](https://github.com/Kanadeforever/GameFixMods/releases/download/Toukiden/ToukidenKiwami_ABConfirm_v1.1.zip)
+  - 把确认键改成A、取消键改成B，适配Xbox手柄习惯。
+
+## [Risen (2023)](https://store.steampowered.com/app/1298710/Risen/)
+- [Font Scale Mod](https://github.com/Kanadeforever/GameFixMods/releases/download/Risen/RisenFontScale.zip)
+  - 字体缩放，高分辨率下字太小可以试试
+  - 需要ultimate asi loader
+  - 无边框窗口化可以配合Borderless Gaming或者我的BorderLimit
+
 ## [BALDR SKY](https://store.steampowered.com/app/741140/Baldr_Sky/)
 - [BALDR SKY Steam Version Crash fix](https://github.com/Kanadeforever/GameFixMods/releases/download/baldrsky/baldrsky_crash_fix.zip)
   - 为中文版制作的，当然英文版也能用
@@ -72,3 +82,33 @@ Some game fix/hack mods.
   - 帮见钱眼开的暗耻和懒狗Gust擦屁股的玩意。修复游戏在3D场景下，CPU的核心越多CPU100%全功率运行的恶性BUG。
   - 除了这个恶性BUG外还重做了个比官方更好的设置程序以替换在非日文系统下打不开的设置程序。
   - 以及简单的修复非日文系统乱码的问题。
+
+## [刀剑封魔录](https://store.steampowered.com/app/1792820) / [刀剑封魔录外传：上古传说](https://store.steampowered.com/app/2924510)
+- [EDSlash](https://github.com/Kanadeforever/EDSlash)
+  - 刀剑封魔录系列大修模组，显示、QOL和手柄操控集成在一个asi里。
+  - 宽屏扩展、主界面居中、字体DPI修复；SDL3手柄适配战斗/调查/菜单/物品界面。
+  - 快捷技能、连招切换、必杀准备、投掷、药品、方向闪避；地面物品名称和自动拾取。
+  - 角色创建随机姓名/生日，游戏内设置界面，TOML配置。
+  - 目前是开发版，Release里下dev-auto包解压到游戏根目录即可，需要自备游戏本体。
+
+## [天地劫序传·幽城幻剑录](https://github.com/Kanadeforever/castlereforge)
+- [CastleReforge](https://github.com/Kanadeforever/castlereforge)
+  - 幽城幻剑录的QOL改进模组套组 + 模组加载器，以台湾第三版为基线。
+  - 非繁中环境下的繁中/CP950运行环境；SDL3手柄；16:9/21:9宽屏插件。
+  - 对话历史、任务追踪、世界任务标记；快速存读档、滚动自动存档、安全扩展存档。
+  - BUG修复、免CD、最大成长、最大掉宝。目前全为开发版，未通关测试。
+
+## [BALDR FORCE EXE](https://github.com/Kanadeforever/BALDRFORCEReforge)
+- [BALDRFORCEReforge](https://github.com/Kanadeforever/BALDRFORCEReforge)
+  - 2003原版clean Win32/x86 EXE的MOD合集，四个独立ASI可以单独或组合加载。
+  - BaldrForceCN：中文汉化运行时（GBK renderer + BFET文本映射）。
+  - BaldrForceGamepad：SDL3现代手柄支持。
+  - BaldrForceVoiceSE：把BFSE的剧情语音接进BFE。
+  - BaldrForceBGMSE：把BFSE的新版BGM移植进BFE。
+
+## [仙剑奇侠传三](https://store.steampowered.com/app/1536070/Sword_and_Fairy_3/)
+- [原生手柄支持模组](https://steamcommunity.com/sharedfiles/filedetails/?id=3750452312)
+  - 为原生不支持手柄的仙剑三添加Xbox手柄操作，用摇杆和按键模拟鼠标键盘输入。
+  - 覆盖场景、买卖、战斗、系统菜单等主要操作，完全替换鼠键。
+  - 内置操作说明：长按选择键半秒后，连点十字键下查看键位图。
+  - 需要配合创意工坊的分辨率补丁一起使用。
