@@ -54,11 +54,21 @@ Some game fix/hack mods.
   - 支持我在别的地方发的官方中文恢复补丁
 
 ## [WRC 4 FIA World Rally Championship](https://store.steampowered.com/app/256330/WRC_4_FIA_World_Rally_Championship/)
-- [WRC4QOL](https://github.com/Kanadeforever/GameFixMods/releases/download/wrc/WRC4QOL.zip)
+- [WRC4QOL](https://github.com/Kanadeforever/GameFixMods/releases/download/WRC4/WRC4QOL.zip)
   - 解除分辨率选择限制，4K随便设置；
   - 修复了进游戏的无效等待时间
   - 跳过片头动画
   - 强烈建议配合dxvk一起使用。
+
+## WRC 3 FIA World Rally Championship
+- [WRC3QOL](https://github.com/Kanadeforever/GameFixMods/releases/download/WRC3/WRC3QOL.zip)
+  - 解除分辨率选择限制，4K随便设置；
+  - 修复了一部分声音组件导致游戏内只有路书的声音的问题（可能需要自行配置屏蔽dll文件的清单）。
+  - 跳过片头动画
+  - 关闭了修改文件后弹出的验证提示（现在也没法进行线上游戏了，没有影响）
+  - 强烈建议配合dxvk一起使用。
+  - 在我自购的杉果客户端版WRC3本体+WRC.3.FIA.V1.0.ALL.SKIDROW.NODVD.zip这个免验证补丁的组合上开发测试
+    - 别问，问就是杉果现在把客户端给砍了搞得我想下以前买的正版源文件都没地方下了，淦！
 
 # Other Game Patch
 
